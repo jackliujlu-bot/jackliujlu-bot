@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是 jackliujlu-bot
 
-<!--
-**jackliujlu-bot/jackliujlu-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我关注机器人运动控制、强化学习和 AI 开发工具。这里整理我的开源项目、技术笔记和公开资料。
 
-Here are some ideas to get you started:
+## 开源项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 项目 | 简介 |
+| --- | --- |
+| [G1 SuperMimic 动作跟踪与起身](https://github.com/jackliujlu-bot/g1-supermimic-getup) | Unitree G1 的动作跟踪和起身策略，包含训练、仿真评估与部署记录。 |
+| [G1 深度视觉行走](https://github.com/jackliujlu-bot/g1-d435-depth-locomotion) | 使用 D435 深度相机的 Unitree G1 行走策略，涵盖训练、仿真验证和部署。 |
+| [RoboParty RPO 盲走](https://github.com/jackliujlu-bot/rpo-blind-locomotion) | RoboParty RPO 的盲走策略，包含 Isaac Lab 训练与 MuJoCo 仿真评估。 |
+| [IssueForge](https://github.com/jackliujlu-bot/issueforge) | 让 AI 编码代理处理 GitHub Issue，并把改动提交为 Pull Request。 |
+
+## 文档与资料
+
+在[资料索引](https://github.com/jackliujlu-bot/jackliujlu-bot/blob/main/docs/README.md)查看项目文档、评估报告和演示资料。
