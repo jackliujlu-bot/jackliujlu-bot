@@ -17,4 +17,4 @@
 
 在[资料索引](https://github.com/jackliujlu-bot/jackliujlu-bot/blob/main/docs/README.md)查看项目文档、评估报告和演示资料。
 
-- [学习资料仓库（learning-resources）](https://github.com/jackliujlu-bot/learning-resources) · 学习笔记、课程与论文资料、实验记录和参考链接。
+- [学习资料仓库（learning-resources）](https://github.com/jackliujlu-bot/learning-resources) · 学习笔记、课程与论文资料、实验记录和参考链接（这是我的宝贝嘎达）。
